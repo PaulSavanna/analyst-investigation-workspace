@@ -1,0 +1,1 @@
+"""Investigation Workspace application package."""
